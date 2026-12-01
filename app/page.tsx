@@ -15,7 +15,7 @@ export default function ProductsPage() {
 
   useEffect(() => {
     // Fetch products from your API route
-    fetch("/api/products")
+    fetch("/api/pokemon")
       .then((res) => res.json())
       .then((data) => {
         setProducts(data)
